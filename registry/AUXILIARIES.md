@@ -72,10 +72,39 @@ An AH entry is protective-belt work. If it changes the founder-stock rule, chron
 
 ### Registered ancillary hypotheses
 
-None yet. PDP-03 should generate them from quantified deficits rather than pre-populating rescue mechanisms.
+#### AH-001 Providential metabolic regulation
+
+- **Explanatory target:** voyage provisioning demand (feed, water, waste,
+  staffing) at screened kind counts under ordinary physiology, as
+  quantified by the PDP-05-001 screen.
+- **Observational inputs:** none direct. Genesis 6:19-21 and 7:2-3, 16
+  warrant preservation and food provision; they do not state a metabolic
+  mechanism. Metabolic suspension is a conjecture, not a revealed
+  mechanism.
+- **Assumptions introduced:** during the voyage, the metabolic demand of
+  the preserved stock was reduced below ordinary active levels by
+  providential regulation. The reduction factor is a scenario variable,
+  stated at every use, never a silent constant.
+- **Proposed mechanism:** unspecified by design. Comparators: ordinary
+  physiology (the A-03 baseline, zero reduction) and naturally supported
+  torpor (A-03c, only for kinds that can sustain it; see OP-05).
+- **Expected consequences:** feed and water demand in screening scale with
+  the registered reduction factor. No consequence for founder genetics:
+  the four-copy limit (BC-6, A-02b) is unchanged.
+- **Discriminator or failure condition:** none presently available that
+  distinguishes providential regulation from unmodelled
+  ordinary-physiology margins. The hypothesis may not be used as an
+  unrestricted miracle parameter: any use states its reduction factor,
+  counts it as an assumption, and reports the zero-reduction case
+  alongside.
+- **Dependencies:** A-03a through A-03f; OP-05; PDP-05-001.
+- **Status:** PROPOSED.
 
 ## Revision log
 
+- 2026-12-01: AH-001 (providential metabolic regulation) registered as
+  PROPOSED under PDP-05-001, per the Charter Rule 4 protocol. The
+  quantified deficit it targets is the PDP-05-001 provisioning screen.
 - 2026-10-03: Added AH-### ancillary-hypothesis protocol under Charter Rule 4.
 - 2026-10-03: Register seeded from the boundary specification (sections
   4.1-4.3).

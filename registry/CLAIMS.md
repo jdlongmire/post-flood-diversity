@@ -25,6 +25,13 @@ registered here before they are used in an argument. Traceability:
 | BC-5 | Kind width is a belt choice; the core requires only that the unit count equal the plans treated as primitive. | `1-boundary/kind-boundary.md` |
 | BC-6 | At any one autosomal locus, a founder pair holds at most four copies. | `1-boundary/preserved-stock.md` |
 
+## Candidate claims (registered before argument; not yet programme commitments)
+
+| ID | Claim | Stated in |
+|----|-------|------------|
+| CC-1 | Preservation hypothesis: preserving a greater pre-Flood diversity reduces the post-Flood speciation required per preserved unit. The size of the reduction is a screening question (PDP-05-001), not an assumed result. | `work-packages/active/PDP-05-001/package.yaml` |
+| CC-2 | DFM integration inputs (50,000-60,000 kinds pre-Fall; 4,000-5,000 kinds post-Flood) are proposed inputs to PDP screening, pending chronology reconciliation (OP-08). They are not PDP chronology and are not adopted by registration. | 2026-12-01 work package request (thinx-gpt) |
+
 ## Methodological claims (charter-level)
 
 | ID | Claim | Stated in |
@@ -34,5 +41,8 @@ registered here before they are used in an argument. Traceability:
 
 ## Revision log
 
+- 2026-12-01: CC-1 and CC-2 registered as candidate claims under
+  PDP-05-001, before argument, per the register-before-you-argue
+  convention. Registration is not adoption.
 - 2026-10-03: Register seeded from the boundary specification. HC-1..HC-5,
   BC-1..BC-6, MC-1..MC-2.

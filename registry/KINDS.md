@@ -29,6 +29,19 @@ Each assessed candidate records: candidate partition; morphology; reproductive c
 
 Enumeration is an active PDP-02 deliverable. Family-level candidates are not presumed to be the correct kind boundary; they provide a reproducible intermediate partition against which broader and narrower hypotheses can be tested.
 
+## Genus and species-complex resolution
+
+Registered 2026-12-01 under PDP-05-001 as a candidate partition
+resolution between the family-level and species-level cuts: partitions
+drawn at genus or species-complex level are admissible candidates for
+PDP-02 classification under the assessment schema above, alongside the
+body-plan, order-level, and family-level hypotheses. Competing kind
+widths are preserved; no width is resolved by registration. A genus or
+species-complex partition is a candidate partition, not a taxonomic
+identity claim about the historical kind, and PDP-05-001 screening uses
+kind counts as scenario variables rather than as findings about which
+partition is correct.
+
 
 ## Assessed candidate: Canidae (PDP-TAX-001)
 
@@ -54,6 +67,9 @@ brought under the same rule. Currently out of scope.
 
 ## Revision log
 
+- 2026-12-01: Genus and species-complex resolution registered as a
+  candidate partition resolution under PDP-05-001. Candidates only; no
+  identity claims.
 - 2026-10-03: PDP-02 activated; decision framework added and registry schema expanded to competing multi-rank hypotheses with explicit downstream burdens.
 - 2026-10-03: Register seeded from the boundary specification (section 3.2).
   Body-plan candidates listed; family-level enumeration reserved for PDP-02.
