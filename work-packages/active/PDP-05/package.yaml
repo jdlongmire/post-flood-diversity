@@ -1,6 +1,9 @@
 id: PDP-05
 title: Ark Biological Boundary
-status: proposed
+status: active
+disposition: open
+opened: 2026-12-01
+stream: ark-biological-boundary
 scope: >
   Establish population, maturity, survivability, and logistics constraints:
   kind counts under each kind-width hypothesis against the hull (BC-2, BC-3),
