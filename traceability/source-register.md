@@ -34,6 +34,12 @@ Role tags: OBS, METHOD, PREDECESSOR, AUX-HYPOTHESIS, TAXONOMY, DATASET.
 | SRC-PDP-105 | Dog10K phase one, PRJNA648123 / PRJEB62420 | DATASET/OBS | PRIMARY-LOCATED | large canid variant panel |
 | SRC-PDP-106 | GCF_011100685.1 UU_Cfam_GSD_1.0 | DATASET | PRIMARY-LOCATED | coordinate/reference framework |
 
+| SRC-PDP-107 | [Black robin genomic trajectories (2022)](https://doi.org/10.1186/s12864-022-08963-1) | OBS | PRIMARY-LOCATED | recovery and genomes |
+| SRC-PDP-108 | [Kestrel bottleneck ringing records (2002)](https://doi.org/10.1046/j.1365-2656.2001.00502.x) | OBS/METHOD | PRIMARY-LOCATED | census and recovery |
+| SRC-PDP-109 | [Stick insect purging (2025)](https://doi.org/10.1093/molbev/msaf079) | OBS/METHOD | PRIMARY-LOCATED | genomic purging inference |
+| SRC-PDP-110 | [Black robin inbreeding depression (2014)](https://doi.org/10.1111/evo.12315) | OBS | PRIMARY-LOCATED | juvenile survival |
+| SRC-PDP-111 | [Kestrel inbreeding and diversity (2008)](https://pubmed.ncbi.nlm.nih.gov/18294297/) | OBS/METHOD | PRIMARY-LOCATED | pedigree estimates |
+
 ## Rule
 
 A source's presence in this register does not make its interpretation a PDP commitment. Claims extracted from each source must retain OBS/INF/AUX/PDP classification under Charter Rule 3.
