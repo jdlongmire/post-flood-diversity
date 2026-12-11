@@ -1,0 +1,29 @@
+id: PDP-03-002
+title: Empirically Constrained Post-Bottleneck Recovery
+status: active
+disposition: open
+opened: 2026-12-11
+parent: PDP-03
+scope: >
+  Establish a source-traceable recovery dataset and conditional demographic/genetic
+  calibration for PDP-03, PDP-04 and PDP-06. Excludes changing founder counts,
+  chronology, kind boundaries, historical verdicts or programme maturity.
+authority_boundary: >
+  JD authorized research, model integration, branch, PR and governed closeout.
+  No external publication, hard-core revision or promotion is authorized.
+actions:
+  - Register primary observations and distinguish observed census from effective founders.
+  - Extract longitudinal demography, interventions, pedigree and genetic outcomes.
+  - Include failed recovery cases and ascertainment bias controls.
+  - Fit stochastic age-structured survival and reproduction models with held-out validation.
+  - Hand off conditional bounds and uncertainty to PDP-04 and PDP-06.
+verification: >
+  Every empirical datum has primary provenance and an OBS/INF classification;
+  missing quantities remain missing; failed recoveries are included; scripts and
+  frozen datasets reproduce results; holdout errors and transfer limitations are
+  reported; PR merged and branch cleanup verified.
+registry_claims: [HC-2, HC-3, HC-4, BC-6, MC-1, O-05, O-06, O-07, O-08, O-09]
+belt_auxiliaries: []
+epistemic_note: >
+  PDP-0 remains unchanged. Recovery examples establish conditional possibility,
+  not probability of universal recovery or historical confirmation.
